@@ -1,0 +1,6 @@
+token.txt
+natija/
+__pycache__/
+*.pyc
+bin/
+obj/

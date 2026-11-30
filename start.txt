@@ -1,0 +1,5 @@
+C# ni ishga tushirish buyrug'i
+dotnet run .\bsa_auto_complete.cs -- 114 --token-file .\token.txt --out .\natija
+
+python uchun ishga tushirish
+py bsa_auto_complete.py 114 --token TOKEN --out "$HOME\Desktop"
